@@ -1,0 +1,56 @@
+{
+  "name": "dsh-think-ultra",
+  "version": "0.15.0",
+  "description": "DSH Think Ultra v0.15.0 - a DeepSeek Harness plugin with four isolated profiles, bounded reasoning-time orchestration, safety guardrails, and evidence-gated configuration experiments. No cross-model superiority claim is made without reproducible evaluation.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/client.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    ".guarded",
+    "scripts/platform.mjs",
+    "scripts/visual-contract.mjs",
+    "scripts/security-cli.mjs",
+    "README.md",
+    "LICENSE",
+    "cordis.patch.yml",
+    "dsh-think-ultra.config.json.example"
+  ],
+  "engines": {
+    "node": ">=22.6",
+    "dsh": ">=0.2.0-rc.2 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "security": "node scripts/security-cli.mjs"
+  },
+  "dependencies": {
+    "schemastery": "^3.18.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.5-alpha.1 <5.0.0",
+    "@deepseek-ai/dsh-agent": ">=0.2.0-rc.2 <0.3.0",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.0-rc.2 <0.3.0",
+    "@deepseek-ai/dsh-client-ui-sidebar": ">=0.2.0-rc.2 <0.3.0",
+    "@deepseek-ai/dsh-tools": ">=0.2.0-rc.2 <0.3.0"
+  }
+}
