@@ -2,7 +2,7 @@
   "name": "dsh-think-ultra",
   "version": "0.15.0",
   "description": "DSH Think Ultra v0.15.0 - a DeepSeek Harness plugin with four isolated profiles, bounded reasoning-time orchestration, safety guardrails, and evidence-gated configuration experiments. No cross-model superiority claim is made without reproducible evaluation.",
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE.md",
   "type": "module",
   "main": "./lib/index.js",
   "types": "./lib/index.d.ts",
@@ -24,7 +24,7 @@
     "scripts/visual-contract.mjs",
     "scripts/security-cli.mjs",
     "README.md",
-    "LICENSE",
+    "LICENSE.md",
     "cordis.patch.yml",
     "dsh-think-ultra.config.json.example"
   ],
