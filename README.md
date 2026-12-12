@@ -124,6 +124,14 @@ Flash / Vision / Pro 模型槽均可独立配置；视觉、代码、长文本�
 
 ## 安装
 
+推荐用 DSH 自带命令安装（会自动把插件登记进当前 profile 的 bundle 列表）：
+
+```bash
+dsh plugin --profile desktop add github:YUEYUEXYS/dsh-think-ultra#v0.15.0
+```
+
+也可以手动解压安装：
+
 1. 从 [Releases](https://github.com/YUEYUEXYS/dsh-think-ultra/releases/latest) 下载 `dsh-think-ultra-0.15.0-protected.zip`。
 2. 在当前 DSH profile 的插件目录中新建 `dsh-think-ultra` 文件夹，并把压缩包内容解压到该文件夹。常见位置：
    - Windows：`%USERPROFILE%\.dsh\profiles\<profile>\node_modules\dsh-think-ultra`
@@ -178,9 +186,10 @@ Release 页面提供 `SHA256SUMS.txt`。Windows 可执行：
 
 ```powershell
 Get-FileHash .\dsh-think-ultra-0.15.0-protected.zip -Algorithm SHA256
+Get-FileHash .\dsh-think-ultra-0.15.0.tgz -Algorithm SHA256
 ```
 
-将结果与 `SHA256SUMS.txt` 中的值比对。
+两个文件都要比对：`SHA256SUMS.txt` 里同时列出了 zip 与 tgz 的哈希。
 
 ---
 
